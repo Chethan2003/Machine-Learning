@@ -1,0 +1,14 @@
+EmployeeID,Name,Gender,Age,Department,Salary,ExperienceYears,JoiningDate
+201,Ravi Kumar,Male,25.0,Engineering,50000.0,2.0,2021-06-01
+202,Asha Singh,Female,32.0,HR,60000.0,5.0,
+203,John Doe,Male,32.0,Engineering,58000.0,3.0,2021-08-15
+204,Meera Patel,Female,32.0,Finance,70000.0,5.0,
+205,Arjun Rao,Male,35.0,Engineering,58000.0,10.0,
+206,Ravi Kumar,Male,25.0,Engineering,50000.0,2.0,2021-06-01
+207,Neha Sharma,Female,28.0,HR,58000.0,5.0,
+208,Akash Verma,Male,32.0,Marketing,45000.0,1.0,2021-12-05
+209,Priya Iyer,Female,42.0,Finance,1000000.0,20.0,
+210,Karan Mehta,Male,40.0,Engineering,75000.0,18.0,
+211,Anita Das,Male,32.0,HR,62000.0,7.0,
+212,Sunil Roy,Male,32.0,Engineering,55000.0,5.0,2021-08-15
+213,Sunil Roy,Male,32.0,Engineering,55000.0,5.0,2021-08-15
